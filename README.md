@@ -1,22 +1,21 @@
-﻿# Module Académique : Gestion des Identités et des Accès — L'Écosystème d'Identité Microsoft Windows Server 2016
+# Windows Server 2016 : identité
 
-## Vue d'ensemble
-Ressource dediee a l'identite, Active Directory et a la gestion des acces sous Windows Server 2016.
+Cours de préparation à l'examen 70-742 : l'écosystème d'identité Microsoft, de l'annuaire à la fédération.
 
-## Positionnement
-- Categorie : Repository technique
-- Role : ressource publiee dans l'ecosysteme Github-Nouveau-Modele, avec une structure HTML harmonisee.
-- Publication cible : [https://sugira-yannick.github.io/MCSA-70-742-Windows-Server-2016](https://sugira-yannick.github.io/MCSA-70-742-Windows-Server-2016)
+**Lire le cours :** https://sugira-yannick.github.io/MCSA-70-742-Windows-Server-2016/
 
-## Contenu
-- Structure : 1 fichier(s) HTML au niveau du repository.
-- Point d'entree principal : index.html quand il est present.
-- Objectif : proposer un contenu lisible, utile et professionnel pour la pedagogie, la reference technique et la valorisation du parcours.
+## Au programme
 
-## Utilisation
-1. Ouvrir la version publiee via GitHub Pages.
-2. Parcourir les sections HTML selon le besoin : apprentissage, revision, demonstration ou consultation rapide.
-3. Revenir au portail principal pour naviguer vers les autres repositories.
+- AD DS : forêts, domaines, réplication multimaître
+- Authentification Kerberos pas à pas
+- Stratégies de groupe (GPO)
+- AD CS (PKI), AD RMS, AD FS
+- DNS et DHCP au service de l'annuaire
 
-## Intention
-Ce repository fait partie d'un ensemble plus large consacre a l'administration systeme et reseau, a la securite, au cloud hybride et aux pratiques DevOps. Le but est de construire une presence web claire, coherente et credible pour des usages pedagogiques, techniques et recrutement.
+## Organisation
+
+Chaque module suit le même fil : une analogie pour poser le modèle mental, l'architecture, les mécanismes internes pas à pas, les protocoles et outils, les erreurs de raisonnement courantes, la façon d'aborder un incident, puis une synthèse à retenir et des pistes pour aller plus loin.
+
+## Licence
+
+Contenu sous licence [CC BY-NC-SA 4.0](LICENSE) : réutilisation libre en citant la source, sans usage commercial, et partage dans les mêmes conditions.
