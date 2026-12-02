@@ -14,7 +14,7 @@ Cours de préparation à l'examen 70-742 : l'écosystème d'identité Microsoft,
 
 ## Organisation
 
-Chaque module suit le même fil : une analogie pour poser le modèle mental, l'architecture, les mécanismes internes pas à pas, les protocoles et outils, les erreurs de raisonnement courantes, la façon d'aborder un incident, puis une synthèse à retenir et des pistes pour aller plus loin.
+Chaque module suit le même fil : une analogie pour situer le sujet, une vue d'ensemble, l'architecture, les mécanismes internes pas à pas, les protocoles et outils, les erreurs de raisonnement courantes, la façon d'aborder un incident, puis une synthèse à retenir et des pistes pour aller plus loin.
 
 ## Licence
 
