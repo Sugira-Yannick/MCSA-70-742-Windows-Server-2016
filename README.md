@@ -1,3 +1,5 @@
+![MCSA 70-742 · Windows Server 2016](https://repository-images.githubusercontent.com/1198411512/9b671de8-2e03-46bc-a64a-569e4b7a247b)
+
 # Windows Server 2016 : identité
 
 Cours de préparation à l'examen 70-742 : l'écosystème d'identité Microsoft, de l'annuaire à la fédération.
